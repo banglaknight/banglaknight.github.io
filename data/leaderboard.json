@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:36:01+00:00",
+ "updated": "2026-11-30T19:37:28+00:00",
  "dev": [
   {
    "team": "PentaML",
@@ -29,7 +29,7 @@
   {
    "team": "zer0_shot",
    "affiliation": "BUET",
-   "score": 0.8386
+   "score": 0.8314
   },
   {
    "team": "X",
@@ -264,7 +264,7 @@
   {
    "team": "chainsawmen",
    "affiliation": "BRAC University",
-   "score": 0.7593
+   "score": 0.7594
   },
   {
    "team": "DiscoBoys",
