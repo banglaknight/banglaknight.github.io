@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:36:00+00:00",
+ "updated": "2026-12-01T19:36:47+00:00",
  "dev": [
   {
    "team": "PentaML",
@@ -20,6 +20,11 @@
    "team": "BRACU_CL",
    "affiliation": "BRAC University",
    "score": 0.8618
+  },
+  {
+   "team": "TensorBit",
+   "affiliation": "KUET",
+   "score": 0.846
   },
   {
    "team": "zer0_shot",
@@ -160,11 +165,6 @@
    "team": "SAS",
    "affiliation": "BRAC University",
    "score": 0.7953
-  },
-  {
-   "team": "TensorBit",
-   "affiliation": "KUET",
-   "score": 0.7952
   },
   {
    "team": "Maxwell's Den",
@@ -337,11 +337,6 @@
    "score": 0.7344
   },
   {
-   "team": "Semantix",
-   "affiliation": "University of Asia Pacific",
-   "score": 0.7331
-  },
-  {
    "team": "RUET R-405",
    "affiliation": "RUET",
    "score": 0.7326
@@ -410,6 +405,11 @@
    "team": "NeuroKnight",
    "affiliation": "KUET",
    "score": 0.7103
+  },
+  {
+   "team": "Semantix",
+   "affiliation": "University of Asia Pacific",
+   "score": 0.7078
   },
   {
    "team": "ASK",
