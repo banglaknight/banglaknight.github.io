@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T02:28:13+00:00",
+ "updated": "2026-12-01T02:53:39+00:00",
  "dev": [
   {
    "team": "PentaML",
@@ -35,6 +35,11 @@
    "team": "X",
    "affiliation": "BUET",
    "score": 0.8306
+  },
+  {
+   "team": "KKL",
+   "affiliation": "GaTech",
+   "score": 0.8285
   },
   {
    "team": "LDV Trier",
@@ -137,14 +142,14 @@
    "score": 0.7985
   },
   {
+   "team": "Court of the Crimson King",
+   "affiliation": "CUET",
+   "score": 0.7977
+  },
+  {
    "team": "ChikunGunya",
    "affiliation": "North South University",
    "score": 0.7967
-  },
-  {
-   "team": "Court of the Crimson King",
-   "affiliation": "CUET",
-   "score": 0.7964
   },
   {
    "team": "SAS",
@@ -185,11 +190,6 @@
    "team": "Code_X",
    "affiliation": "University of Dhaka",
    "score": 0.7811
-  },
-  {
-   "team": "KKL",
-   "affiliation": "GaTech",
-   "score": 0.7788
   },
   {
    "team": "BornoShield",
@@ -462,6 +462,11 @@
    "score": 0.6883
   },
   {
+   "team": "TACKLE LAB",
+   "affiliation": "UNB",
+   "score": 0.6859
+  },
+  {
    "team": "Oryza",
    "affiliation": "CUET",
    "score": 0.6849
@@ -485,11 +490,6 @@
    "team": "BanglaGuard",
    "affiliation": "IUBAT – International University of Business Agriculture and Technology",
    "score": 0.6734
-  },
-  {
-   "team": "TACKLE LAB",
-   "affiliation": "UNB",
-   "score": 0.6719
   },
   {
    "team": "team67",
