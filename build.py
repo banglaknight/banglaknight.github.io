@@ -310,7 +310,7 @@ PROMO = """<aside class="promo wrap" aria-label="Another shared task">
     <div class="promo-text">
       <p class="promo-kicker">{{i:code}}Join another shared task</p>
       <h2>LangCode 2027 · Task 1: Multilingual Code Generation</h2>
-      <p>Write a program in Python, C, Lua or another language from a problem described in one of 50 natural languages. Systems are ranked by Pass@1 on hidden tests, and two starter notebooks run on a free Colab GPU. It follows the same calendar as BanglaKnight: test phase Jan 8–24, 2027, papers due Feb 15.</p>
+      <p>Write a program in Python, C, Lua or another language from a problem described in one of 50 natural languages. Systems are ranked by Pass@1 on hidden tests, and two starter notebooks run on a free Colab GPU. Its test phase matches BanglaKnight's (Jan 8–24, 2027); results come out Jan 25 and system papers are due Feb 5.</p>
     </div>
     <div class="promo-links">
       <a class="btn btn-primary" href="https://langcode2027.github.io/task1/" target="_blank" rel="noopener">Task website ↗</a>
