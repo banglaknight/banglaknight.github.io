@@ -28,6 +28,9 @@ OUT = ROOT / "data" / "leaderboard.json"
 API = "https://www.codabench.org/api/phases/{}/get_leaderboard/?page_size=all"   # default page is 50 rows
 PHASES = {"dev": (31037, "dev_score"), "test": (31038, "test_score")}
 ORGANIZERS = {"raihan_nishad", "nishat008"}         # our own CodaBench accounts: never shown on the site boards
+# Second accounts of teams that submitted from two accounts (decided 2026-11-30; the teams were warned).
+# CodaBench's Force_Last leaderboard cannot be edited, so these rows are hidden on the site only.
+HIDDEN = {"aliasifkhan", "atiar11"}
 
 
 class BotCheck(Exception):
@@ -65,7 +68,7 @@ def fetch(phase_id):
 def entries(submissions, key):
     out = []
     for s in submissions:
-        if s.get("owner") in ORGANIZERS:
+        if s.get("owner") in ORGANIZERS or s.get("owner") in HIDDEN:
             continue
         score = next((float(x["score"]) for x in s.get("scores", []) if x.get("column_key") == key), None)
         if score is None:                           # hidden (test phase before Feb 3) or not scored

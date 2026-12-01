@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T02:06:04+00:00",
+ "updated": "2026-12-01T02:28:13+00:00",
  "dev": [
   {
    "team": "PentaML",
@@ -35,11 +35,6 @@
    "team": "X",
    "affiliation": "BUET",
    "score": 0.8306
-  },
-  {
-   "team": "zer0_shot",
-   "affiliation": "BUET",
-   "score": 0.8243
   },
   {
    "team": "LDV Trier",
@@ -305,11 +300,6 @@
    "team": "BEncoders",
    "affiliation": "Center for Computational and Data Sciences",
    "score": 0.7409
-  },
-  {
-   "team": "SAS",
-   "affiliation": "BRAC University",
-   "score": 0.739
   },
   {
    "team": "Marsam",
