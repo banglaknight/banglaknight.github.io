@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:35:36+00:00",
+ "updated": "2026-12-02T19:36:28+00:00",
  "dev": [
   {
    "team": "PentaML",
@@ -505,6 +505,11 @@
    "team": "lonely_fighter",
    "affiliation": "lonely_fighter",
    "score": 0.6599
+  },
+  {
+   "team": "Semicolon",
+   "affiliation": "IUBAT – International University of Business Agriculture and Technology",
+   "score": 0.657
   },
   {
    "team": "thunder",
