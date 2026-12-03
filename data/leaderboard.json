@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:35:46+00:00",
+ "updated": "2026-12-03T19:26:25+00:00",
  "dev": [
   {
    "team": "PentaML",
@@ -560,6 +560,11 @@
    "team": "aspirants",
    "affiliation": "CUET",
    "score": 0.6417
+  },
+  {
+   "team": "Ghurte Elam Ektu",
+   "affiliation": "RUET",
+   "score": 0.6401
   },
   {
    "team": "Onirban",
