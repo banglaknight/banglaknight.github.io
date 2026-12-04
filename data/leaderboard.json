@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:35:50+00:00",
+ "updated": "2026-12-04T19:36:35+00:00",
  "dev": [
   {
    "team": "KKL",
@@ -427,11 +427,6 @@
    "score": 0.7206
   },
   {
-   "team": "Triple M",
-   "affiliation": "KUET",
-   "score": 0.7194
-  },
-  {
    "team": "Deepon Halder",
    "affiliation": "IIEST Shibpur",
    "score": 0.7174
@@ -470,6 +465,11 @@
    "team": "nocturnal_emission",
    "affiliation": "Sylhet Engineering College",
    "score": 0.7099
+  },
+  {
+   "team": "Triple M",
+   "affiliation": "KUET",
+   "score": 0.7098
   },
   {
    "team": "ASK",
