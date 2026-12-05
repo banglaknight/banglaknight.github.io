@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:35:40+00:00",
+ "updated": "2026-12-05T19:36:34+00:00",
  "dev": [
   {
    "team": "KKL",
@@ -387,6 +387,11 @@
    "score": 0.7317
   },
   {
+   "team": "Semantix",
+   "affiliation": "University of Asia Pacific",
+   "score": 0.7314
+  },
+  {
    "team": "zero",
    "affiliation": "BUET",
    "score": 0.7312
@@ -415,11 +420,6 @@
    "team": "gk",
    "affiliation": "KUET",
    "score": 0.7265
-  },
-  {
-   "team": "Semantix",
-   "affiliation": "University of Asia Pacific",
-   "score": 0.7262
   },
   {
    "team": "TryTillDeath",
