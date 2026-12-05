@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-05T00:48:51+00:00",
+ "updated": "2026-12-05T18:35:40+00:00",
  "dev": [
   {
    "team": "KKL",
    "affiliation": "GaTech",
-   "score": 0.9205
+   "score": 0.9225
   },
   {
    "team": "TensorBit",
@@ -17,24 +17,24 @@
    "score": 0.9064
   },
   {
+   "team": "zer0_shot",
+   "affiliation": "BUET",
+   "score": 0.903
+  },
+  {
    "team": "CUET_AL_Masaar",
    "affiliation": "CUET",
    "score": 0.893
   },
   {
-   "team": "zer0_shot",
-   "affiliation": "BUET",
-   "score": 0.8814
+   "team": "BRACU_CL",
+   "affiliation": "BRAC University",
+   "score": 0.8793
   },
   {
    "team": "AK",
    "affiliation": "QMUL",
    "score": 0.8764
-  },
-  {
-   "team": "BRACU_CL",
-   "affiliation": "BRAC University",
-   "score": 0.8618
   },
   {
    "team": "FoySolo",
@@ -52,14 +52,14 @@
    "score": 0.8306
   },
   {
-   "team": "N00B",
-   "affiliation": "RUET",
-   "score": 0.8259
-  },
-  {
    "team": "LDV Trier",
    "affiliation": "Universität Trier",
    "score": 0.8243
+  },
+  {
+   "team": "N00B",
+   "affiliation": "RUET",
+   "score": 0.8236
   },
   {
    "team": "ShobdoProhori",
@@ -87,6 +87,11 @@
    "score": 0.8131
   },
   {
+   "team": "RaRa_IUBAT",
+   "affiliation": "International University of Business Agriculture and Technology (IUBAT)",
+   "score": 0.8127
+  },
+  {
    "team": "KingKong",
    "affiliation": "Green University of Bangladesh",
    "score": 0.8124
@@ -97,14 +102,14 @@
    "score": 0.8115
   },
   {
-   "team": "RaRa_IUBAT",
-   "affiliation": "International University of Business Agriculture and Technology (IUBAT)",
-   "score": 0.8085
-  },
-  {
    "team": "ISHRAQ_Fan_Club",
    "affiliation": "Islamic University of Technology",
    "score": 0.8063
+  },
+  {
+   "team": "Void",
+   "affiliation": "KUET",
+   "score": 0.8054
   },
   {
    "team": "Batman",
@@ -137,11 +142,6 @@
    "score": 0.8001
   },
   {
-   "team": "Void",
-   "affiliation": "KUET",
-   "score": 0.7994
-  },
-  {
    "team": "Uncertainty",
    "affiliation": "University of Scholars",
    "score": 0.7985
@@ -162,9 +162,19 @@
    "score": 0.7953
   },
   {
+   "team": "TenZen",
+   "affiliation": "XUET",
+   "score": 0.7937
+  },
+  {
    "team": "Maxwell's Den",
    "affiliation": "BRAC University",
    "score": 0.7919
+  },
+  {
+   "team": "9 ¾ Missing Values",
+   "affiliation": "KUET",
+   "score": 0.7901
   },
   {
    "team": "InvariantNLP",
@@ -190,11 +200,6 @@
    "team": "Code_X",
    "affiliation": "University of Dhaka",
    "score": 0.7811
-  },
-  {
-   "team": "9 ¾ Missing Values",
-   "affiliation": "KUET",
-   "score": 0.7803
   },
   {
    "team": "Learners",
@@ -230,11 +235,6 @@
    "team": "Nura Pagla",
    "affiliation": "NUET",
    "score": 0.7707
-  },
-  {
-   "team": "zero",
-   "affiliation": "BUET",
-   "score": 0.7701
   },
   {
    "team": "Akash",
@@ -277,13 +277,13 @@
    "score": 0.7567
   },
   {
-   "team": "TenZen",
-   "affiliation": "XUET",
-   "score": 0.7566
+   "team": "Choturongo",
+   "affiliation": "KUET",
+   "score": 0.755
   },
   {
    "team": "Torwächter",
-   "affiliation": "Julian maximilian universität würzburg / Soofi",
+   "affiliation": "JMU",
    "score": 0.7543
   },
   {
@@ -295,11 +295,6 @@
    "team": "TokenHunter",
    "affiliation": "No Affiliation",
    "score": 0.751
-  },
-  {
-   "team": "chainsawmen",
-   "affiliation": "BRAC University",
-   "score": 0.7508
   },
   {
    "team": "Team_Noob",
@@ -332,6 +327,11 @@
    "score": 0.7409
   },
   {
+   "team": "Buet_No_time_to_die",
+   "affiliation": "Buet",
+   "score": 0.7395
+  },
+  {
    "team": "Marsam",
    "affiliation": "IUS",
    "score": 0.7371
@@ -347,9 +347,9 @@
    "score": 0.7366
   },
   {
-   "team": "Buet_No_time_to_die",
-   "affiliation": "Buet",
-   "score": 0.7351
+   "team": "emni",
+   "affiliation": "emni",
+   "score": 0.7364
   },
   {
    "team": "Nguyen Huu Vinh",
@@ -367,6 +367,11 @@
    "score": 0.7344
   },
   {
+   "team": "nocturnal_emission",
+   "affiliation": "Sylhet Engineering College",
+   "score": 0.7333
+  },
+  {
    "team": "RUET R-405",
    "affiliation": "RUET",
    "score": 0.7326
@@ -382,6 +387,11 @@
    "score": 0.7317
   },
   {
+   "team": "zero",
+   "affiliation": "BUET",
+   "score": 0.7312
+  },
+  {
    "team": "NoobMan",
    "affiliation": "Chittagong University of Engineering and Technology",
    "score": 0.7295
@@ -390,6 +400,11 @@
    "team": "OneManArmy",
    "affiliation": "OneManArmy",
    "score": 0.7292
+  },
+  {
+   "team": "chainsawmen",
+   "affiliation": "BRAC University",
+   "score": 0.7285
   },
   {
    "team": "RMRL",
@@ -402,14 +417,14 @@
    "score": 0.7265
   },
   {
+   "team": "Semantix",
+   "affiliation": "University of Asia Pacific",
+   "score": 0.7262
+  },
+  {
    "team": "TryTillDeath",
    "affiliation": "N/A",
    "score": 0.7261
-  },
-  {
-   "team": "emni",
-   "affiliation": "emni",
-   "score": 0.7258
   },
   {
    "team": "Tu Nguyen",
@@ -437,24 +452,14 @@
    "score": 0.7171
   },
   {
+   "team": "AI_Has_Come",
+   "affiliation": "CUET",
+   "score": 0.7164
+  },
+  {
    "team": "BanglaNext",
    "affiliation": "Green University of Bangladesh",
    "score": 0.7152
-  },
-  {
-   "team": "nocturnal_emission",
-   "affiliation": "Sylhet Engineering College",
-   "score": 0.7149
-  },
-  {
-   "team": "Semantix",
-   "affiliation": "University of Asia Pacific",
-   "score": 0.7143
-  },
-  {
-   "team": "Choturongo",
-   "affiliation": "KUET",
-   "score": 0.7137
   },
   {
    "team": "Mr. Bombastic",
@@ -517,6 +522,11 @@
    "score": 0.6917
   },
   {
+   "team": "Semicolon",
+   "affiliation": "IUBAT – International University of Business Agriculture and Technology",
+   "score": 0.6896
+  },
+  {
    "team": "RNG",
    "affiliation": "CUET",
    "score": 0.689
@@ -572,11 +582,6 @@
    "score": 0.6524
   },
   {
-   "team": "Semicolon",
-   "affiliation": "IUBAT – International University of Business Agriculture and Technology",
-   "score": 0.65
-  },
-  {
    "team": "FirstTime মামা",
    "affiliation": "Chittagong University of Engineering & Technology",
    "score": 0.646
@@ -620,11 +625,6 @@
    "team": "Abu Bakkar",
    "affiliation": "BOET",
    "score": 0.6069
-  },
-  {
-   "team": "AI_HAS_COME",
-   "affiliation": "CUET",
-   "score": 0.5361
   },
   {
    "team": "Kaio_Ken",
