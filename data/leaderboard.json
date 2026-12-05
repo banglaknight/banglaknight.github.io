@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:36:35+00:00",
+ "updated": "2026-12-05T00:48:51+00:00",
  "dev": [
   {
    "team": "KKL",
@@ -192,6 +192,11 @@
    "score": 0.7811
   },
   {
+   "team": "9 ¾ Missing Values",
+   "affiliation": "KUET",
+   "score": 0.7803
+  },
+  {
    "team": "Learners",
    "affiliation": "KUET",
    "score": 0.7801
@@ -282,11 +287,6 @@
    "score": 0.7543
   },
   {
-   "team": "9 ¾ Missing Values",
-   "affiliation": "KUET",
-   "score": 0.753
-  },
-  {
    "team": "NULL",
    "affiliation": "RUET",
    "score": 0.7516
@@ -332,11 +332,6 @@
    "score": 0.7409
   },
   {
-   "team": "NeuroKnight",
-   "affiliation": "KUET",
-   "score": 0.7406
-  },
-  {
    "team": "Marsam",
    "affiliation": "IUS",
    "score": 0.7371
@@ -380,6 +375,11 @@
    "team": "Team_UAlbany",
    "affiliation": "State University of New York at Albany",
    "score": 0.7321
+  },
+  {
+   "team": "Triple M",
+   "affiliation": "KUET",
+   "score": 0.7317
   },
   {
    "team": "NoobMan",
@@ -442,9 +442,9 @@
    "score": 0.7152
   },
   {
-   "team": "MrittuMachines",
-   "affiliation": "IUT",
-   "score": 0.715
+   "team": "nocturnal_emission",
+   "affiliation": "Sylhet Engineering College",
+   "score": 0.7149
   },
   {
    "team": "Semantix",
@@ -460,16 +460,6 @@
    "team": "Mr. Bombastic",
    "affiliation": "BRACU",
    "score": 0.7136
-  },
-  {
-   "team": "nocturnal_emission",
-   "affiliation": "Sylhet Engineering College",
-   "score": 0.7099
-  },
-  {
-   "team": "Triple M",
-   "affiliation": "KUET",
-   "score": 0.7098
   },
   {
    "team": "ASK",
@@ -500,6 +490,11 @@
    "team": "BadBuzz",
    "affiliation": "BUBT",
    "score": 0.6982
+  },
+  {
+   "team": "NeuroKnight",
+   "affiliation": "KUET",
+   "score": 0.6961
   },
   {
    "team": "TACKLE LAB",
@@ -550,6 +545,11 @@
    "team": "team67",
    "affiliation": "Brac University",
    "score": 0.6662
+  },
+  {
+   "team": "MrittuMachines",
+   "affiliation": "IUT",
+   "score": 0.6608
   },
   {
    "team": "lonely_fighter",
