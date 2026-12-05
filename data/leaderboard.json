@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:36:34+00:00",
+ "updated": "2026-12-05T23:56:40+00:00",
  "dev": [
   {
    "team": "KKL",
@@ -282,11 +282,6 @@
    "score": 0.755
   },
   {
-   "team": "Torwächter",
-   "affiliation": "JMU",
-   "score": 0.7543
-  },
-  {
    "team": "NULL",
    "affiliation": "RUET",
    "score": 0.7516
@@ -467,6 +462,11 @@
    "score": 0.7136
   },
   {
+   "team": "Torwächter",
+   "affiliation": "JMU",
+   "score": 0.7131
+  },
+  {
    "team": "ASK",
    "affiliation": "University of Dhaka",
    "score": 0.7059
@@ -577,6 +577,11 @@
    "score": 0.6566
   },
   {
+   "team": "Kaio_Ken",
+   "affiliation": "UIU",
+   "score": 0.6544
+  },
+  {
    "team": "AFRAHNiX",
    "affiliation": "University of Scholars",
    "score": 0.6524
@@ -625,11 +630,6 @@
    "team": "Abu Bakkar",
    "affiliation": "BOET",
    "score": 0.6069
-  },
-  {
-   "team": "Kaio_Ken",
-   "affiliation": "UIU",
-   "score": 0.3993
   }
  ],
  "test": []
