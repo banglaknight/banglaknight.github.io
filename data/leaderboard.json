@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:36:42+00:00",
+ "updated": "2026-12-07T00:03:06+00:00",
  "dev": [
   {
    "team": "KKL",
@@ -357,14 +357,14 @@
    "score": 0.7368
   },
   {
+   "team": "emni",
+   "affiliation": "emni",
+   "score": 0.7368
+  },
+  {
    "team": "SAA",
    "affiliation": "BRAC University",
    "score": 0.7366
-  },
-  {
-   "team": "emni",
-   "affiliation": "emni",
-   "score": 0.7364
   },
   {
    "team": "Nguyen Huu Vinh",
