@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:36:16+00:00",
+ "updated": "2026-12-08T06:03:24+00:00",
  "dev": [
   {
    "team": "KKL",
@@ -37,9 +37,14 @@
    "score": 0.8764
   },
   {
+   "team": "KingKong",
+   "affiliation": "Green University of Bangladesh",
+   "score": 0.85
+  },
+  {
    "team": "Void",
    "affiliation": "KUET",
-   "score": 0.8539
+   "score": 0.8493
   },
   {
    "team": "FoySolo",
@@ -50,6 +55,11 @@
    "team": "Wings of Freedom",
    "affiliation": "University of Alberta, BUET",
    "score": 0.8402
+  },
+  {
+   "team": "Team_ss",
+   "affiliation": "KUET",
+   "score": 0.8309
   },
   {
    "team": "X",
@@ -95,16 +105,6 @@
    "team": "RaRa_IUBAT",
    "affiliation": "International University of Business Agriculture and Technology (IUBAT)",
    "score": 0.8127
-  },
-  {
-   "team": "KingKong",
-   "affiliation": "Green University of Bangladesh",
-   "score": 0.8124
-  },
-  {
-   "team": "Team_ss",
-   "affiliation": "KUET",
-   "score": 0.8115
   },
   {
    "team": "ISHRAQ_Fan_Club",
@@ -192,6 +192,11 @@
    "score": 0.7846
   },
   {
+   "team": "chainsawmen",
+   "affiliation": "BRAC University",
+   "score": 0.7829
+  },
+  {
    "team": "Cyborg",
    "affiliation": "United International University",
    "score": 0.7817
@@ -200,11 +205,6 @@
    "team": "Code_X",
    "affiliation": "University of Dhaka",
    "score": 0.7811
-  },
-  {
-   "team": "chainsawmen",
-   "affiliation": "BRAC University",
-   "score": 0.781
   },
   {
    "team": "KMinds",
@@ -582,6 +582,11 @@
    "score": 0.6599
   },
   {
+   "team": "aspirants",
+   "affiliation": "CUET",
+   "score": 0.6596
+  },
+  {
    "team": "Ghurte Elam Ektu",
    "affiliation": "RUET",
    "score": 0.6584
@@ -612,11 +617,6 @@
    "score": 0.646
   },
   {
-   "team": "aspirants",
-   "affiliation": "CUET",
-   "score": 0.6417
-  },
-  {
    "team": "Onirban",
    "affiliation": "NUIST",
    "score": 0.64
@@ -625,6 +625,11 @@
    "team": "Team QuantumFlux",
    "affiliation": "Chittagong University of Engineering and Technology",
    "score": 0.6397
+  },
+  {
+   "team": "EnragedMf",
+   "affiliation": "Self",
+   "score": 0.6344
   },
   {
    "team": "CUET_Netrunners",
