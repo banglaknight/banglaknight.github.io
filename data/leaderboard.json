@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:36:10+00:00",
+ "updated": "2026-12-09T03:33:13+00:00",
  "dev": [
   {
    "team": "KKL",
@@ -232,6 +232,11 @@
    "score": 0.7785
   },
   {
+   "team": "Nirapod_LLM",
+   "affiliation": "BRAC University",
+   "score": 0.7773
+  },
+  {
    "team": "Tagore",
    "affiliation": "MTU",
    "score": 0.7716
@@ -300,11 +305,6 @@
    "team": "roflmaok",
    "affiliation": "TBD",
    "score": 0.7536
-  },
-  {
-   "team": "Nirapod_LLM",
-   "affiliation": "BRAC University",
-   "score": 0.7518
   },
   {
    "team": "NULL",
