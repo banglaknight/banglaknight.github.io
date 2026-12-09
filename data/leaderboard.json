@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:35:32+00:00",
+ "updated": "2026-12-09T19:36:19+00:00",
  "dev": [
   {
    "team": "KKL",
@@ -177,11 +177,6 @@
    "score": 0.7901
   },
   {
-   "team": "chainsawmen",
-   "affiliation": "BRAC University",
-   "score": 0.7893
-  },
-  {
    "team": "InvariantNLP",
    "affiliation": "University of Asia Pacific",
    "score": 0.7884
@@ -300,6 +295,11 @@
    "team": "safe-tea",
    "affiliation": "Bindu Labs",
    "score": 0.7553
+  },
+  {
+   "team": "chainsawmen",
+   "affiliation": "BRAC University",
+   "score": 0.7541
   },
   {
    "team": "roflmaok",
