@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:30:37+00:00",
+ "updated": "2026-12-10T18:35:31+00:00",
  "dev": [
   {
    "team": "KKL",
@@ -57,14 +57,14 @@
    "score": 0.8402
   },
   {
+   "team": "Batman",
+   "affiliation": "Gotham City",
+   "score": 0.8348
+  },
+  {
    "team": "X",
    "affiliation": "BUET",
    "score": 0.8306
-  },
-  {
-   "team": "Batman",
-   "affiliation": "CCDS",
-   "score": 0.8245
   },
   {
    "team": "LDV Trier",
@@ -162,19 +162,24 @@
    "score": 0.7937
   },
   {
+   "team": "safe-tea",
+   "affiliation": "Bindu Labs",
+   "score": 0.7924
+  },
+  {
    "team": "Maxwell's Den",
    "affiliation": "BRAC University",
    "score": 0.7919
   },
   {
-   "team": "chainsawmen",
-   "affiliation": "BRAC University",
-   "score": 0.7911
-  },
-  {
    "team": "9 ¾ Missing Values",
    "affiliation": "KUET",
    "score": 0.7901
+  },
+  {
+   "team": "chainsawmen",
+   "affiliation": "BRAC University",
+   "score": 0.7886
   },
   {
    "team": "InvariantNLP",
@@ -292,9 +297,9 @@
    "score": 0.7567
   },
   {
-   "team": "safe-tea",
-   "affiliation": "Bindu Labs",
-   "score": 0.7553
+   "team": "510",
+   "affiliation": "KUET",
+   "score": 0.7565
   },
   {
    "team": "roflmaok",
@@ -382,6 +387,11 @@
    "score": 0.7366
   },
   {
+   "team": "Oryza",
+   "affiliation": "CUET",
+   "score": 0.7365
+  },
+  {
    "team": "Triple M",
    "affiliation": "KUET",
    "score": 0.7365
@@ -412,6 +422,11 @@
    "score": 0.7333
   },
   {
+   "team": "BRACU_Maxwell_Den_computer_mechanics",
+   "affiliation": "BRAC University",
+   "score": 0.733
+  },
+  {
    "team": "RUET R-405",
    "affiliation": "RUET",
    "score": 0.7326
@@ -427,19 +442,14 @@
    "score": 0.7299
   },
   {
-   "team": "NoobMan",
-   "affiliation": "Chittagong University of Engineering and Technology",
-   "score": 0.7295
-  },
-  {
-   "team": "Oryza",
-   "affiliation": "CUET",
-   "score": 0.7294
-  },
-  {
    "team": "OneManArmy",
    "affiliation": "OneManArmy",
    "score": 0.7292
+  },
+  {
+   "team": "Avengers",
+   "affiliation": "IUBAT",
+   "score": 0.7275
   },
   {
    "team": "RMRL",
@@ -502,6 +512,11 @@
    "score": 0.7046
   },
   {
+   "team": "NoobMan",
+   "affiliation": "Chittagong University of Engineering and Technology",
+   "score": 0.7037
+  },
+  {
    "team": "CipherPulse",
    "affiliation": "Independent Researcher",
    "score": 0.7033
@@ -557,11 +572,6 @@
    "score": 0.6798
   },
   {
-   "team": "BanglaGuard",
-   "affiliation": "IUBAT – International University of Business Agriculture and Technology",
-   "score": 0.6734
-  },
-  {
    "team": "Team_404",
    "affiliation": "Chittagong University of Engineering and Technology",
    "score": 0.6712
@@ -570,11 +580,6 @@
    "team": "team67",
    "affiliation": "Brac University",
    "score": 0.6662
-  },
-  {
-   "team": "aspirants",
-   "affiliation": "CUET",
-   "score": 0.666
   },
   {
    "team": "MrittuMachines",
@@ -627,6 +632,11 @@
    "score": 0.6397
   },
   {
+   "team": "aspirants",
+   "affiliation": "CUET",
+   "score": 0.6378
+  },
+  {
    "team": "EnragedMf",
    "affiliation": "Self",
    "score": 0.6344
@@ -660,6 +670,11 @@
    "team": "Team_ss",
    "affiliation": "KUET",
    "score": 0.4256
+  },
+  {
+   "team": "Nothing",
+   "affiliation": "Independent",
+   "score": 0.2946
   }
  ],
  "test": []
