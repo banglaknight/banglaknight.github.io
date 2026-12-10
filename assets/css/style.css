@@ -642,14 +642,14 @@ a:hover { color: var(--link-hover); }
 .hero { padding: 34px 0 30px; }
 .hero-photo {
   background:
-    linear-gradient(90deg, rgba(0, 0, 0, .62) 0%, rgba(0, 0, 0, .44) 45%, rgba(0, 0, 0, .1) 75%, rgba(0, 0, 0, 0) 100%),
+    linear-gradient(90deg, rgba(0, 0, 0, .64) 0%, rgba(0, 0, 0, .52) 40%, rgba(0, 0, 0, .32) 58%, rgba(0, 0, 0, .08) 80%, rgba(0, 0, 0, 0) 100%),
     linear-gradient(180deg, rgba(0, 0, 0, .04) 0%, rgba(0, 0, 0, .26) 100%),
     url("../img/sf-golden-gate.jpg") center 35% / cover no-repeat;
 }
 .page-head {
   padding: 34px 0 30px;
   background:
-    linear-gradient(90deg, rgba(0, 0, 0, .62) 0%, rgba(0, 0, 0, .44) 45%, rgba(0, 0, 0, .1) 75%, rgba(0, 0, 0, 0) 100%),
+    linear-gradient(90deg, rgba(0, 0, 0, .64) 0%, rgba(0, 0, 0, .52) 40%, rgba(0, 0, 0, .32) 58%, rgba(0, 0, 0, .08) 80%, rgba(0, 0, 0, 0) 100%),
     linear-gradient(180deg, rgba(0, 0, 0, .04) 0%, rgba(0, 0, 0, .26) 100%),
     var(--photo) center 40% / cover no-repeat;
 }
@@ -672,7 +672,7 @@ a:hover { color: var(--link-hover); }
 .hero .facts .ico { color: var(--hero-accent); }
 .hero .facts .fact-live { background: rgba(255, 255, 255, .12); border-color: rgba(255, 255, 255, .34); color: #fff;
   -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); border-color: var(--hero-accent); padding: 0; }
-.hero .facts .fact-live a, .hero li a { color: #fff; text-decoration: underline; text-underline-offset: 2px; }
+.hero .facts .fact-live a, .hero .facts li a { color: #fff; text-decoration: underline; text-underline-offset: 2px; }
 .hero .facts .fact-live a:hover { background: var(--hero-accent); color: #0B1420; text-shadow: none; }
 .hero .facts .fact-live a:hover .ico { color: #0B1420; }
 .hero .btn-ghost { background: rgba(255, 255, 255, .12); border-color: rgba(255, 255, 255, .34); color: #fff;
