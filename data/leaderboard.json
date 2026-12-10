@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:36:19+00:00",
+ "updated": "2026-12-10T07:30:37+00:00",
  "dev": [
   {
    "team": "KKL",
@@ -19,7 +19,7 @@
   {
    "team": "PentaML",
    "affiliation": "Penta Global Ltd",
-   "score": 0.9064
+   "score": 0.9072
   },
   {
    "team": "CUET_AL_Masaar",
@@ -42,6 +42,11 @@
    "score": 0.8555
   },
   {
+   "team": "Void",
+   "affiliation": "KUET",
+   "score": 0.8539
+  },
+  {
    "team": "FoySolo",
    "affiliation": "N/A",
    "score": 0.8479
@@ -52,23 +57,13 @@
    "score": 0.8402
   },
   {
-   "team": "Void",
-   "affiliation": "KUET",
-   "score": 0.8382
-  },
-  {
    "team": "X",
    "affiliation": "BUET",
    "score": 0.8306
   },
   {
-   "team": "Team_ss",
-   "affiliation": "KUET",
-   "score": 0.8295
-  },
-  {
    "team": "Batman",
-   "affiliation": "Independent University, Bangladesh",
+   "affiliation": "CCDS",
    "score": 0.8245
   },
   {
@@ -132,6 +127,11 @@
    "score": 0.8021
   },
   {
+   "team": "Uncertainty",
+   "affiliation": "University of Scholars",
+   "score": 0.8014
+  },
+  {
    "team": "Court of the Crimson King",
    "affiliation": "CUET",
    "score": 0.8011
@@ -140,11 +140,6 @@
    "team": "UIT@TD",
    "affiliation": "VNUHCM - University of Information Technology (UIT)",
    "score": 0.8001
-  },
-  {
-   "team": "Uncertainty",
-   "affiliation": "University of Scholars",
-   "score": 0.7985
   },
   {
    "team": "ChikunGunya",
@@ -170,6 +165,11 @@
    "team": "Maxwell's Den",
    "affiliation": "BRAC University",
    "score": 0.7919
+  },
+  {
+   "team": "chainsawmen",
+   "affiliation": "BRAC University",
+   "score": 0.7911
   },
   {
    "team": "9 ¾ Missing Values",
@@ -297,11 +297,6 @@
    "score": 0.7553
   },
   {
-   "team": "chainsawmen",
-   "affiliation": "BRAC University",
-   "score": 0.7541
-  },
-  {
    "team": "roflmaok",
    "affiliation": "TBD",
    "score": 0.7536
@@ -335,6 +330,11 @@
    "team": "KnightFusion_BD",
    "affiliation": "IUBAT",
    "score": 0.7463
+  },
+  {
+   "team": "Tribeni",
+   "affiliation": "Z. H. Sikder University of Science and Technology",
+   "score": 0.743
   },
   {
    "team": "mam13",
@@ -647,11 +647,6 @@
    "score": 0.6342
   },
   {
-   "team": "Tribeni",
-   "affiliation": "Z. H. Sikder University of Science and Technology",
-   "score": 0.6341
-  },
-  {
    "team": "n0e",
    "affiliation": "SUET",
    "score": 0.6144
@@ -660,6 +655,11 @@
    "team": "Abu Bakkar",
    "affiliation": "BOET",
    "score": 0.6069
+  },
+  {
+   "team": "Team_ss",
+   "affiliation": "KUET",
+   "score": 0.4256
   }
  ],
  "test": []
