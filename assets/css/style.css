@@ -636,39 +636,85 @@ a:hover { color: var(--link-hover); }
 .notice-ok { background: var(--safe-soft); border-bottom-color: #A9DDBF; }
 .notice-ok strong { color: var(--safe); }
 
-/* ---- full-width photo hero, NAACL 2027 style (2026-12-09) ----
-   The photo runs edge to edge; a dark scrim (heaviest behind the copy) and a soft
-   text shadow keep the white text readable. The Important Dates card stays a solid card. */
-.hero { --scrim: 7, 10, 16; padding: 40px 0 34px; color: #fff; border-bottom: 1px solid var(--line); }
+/* == HERO-THEME START (option B: full-width photo headers on every page, NAACL badge) == */
+:root { --hero-accent: #F5C451; --tint: 20, 20, 22; }
+.hero, .page-head { color: #fff; border-bottom: 1px solid var(--line); }
+.hero { padding: 34px 0 30px; }
 .hero-photo {
   background:
-    linear-gradient(90deg, rgba(var(--scrim), .84) 0%, rgba(var(--scrim), .7) 38%, rgba(var(--scrim), .38) 70%, rgba(var(--scrim), .22) 100%),
-    linear-gradient(180deg, rgba(var(--scrim), .1) 0%, rgba(var(--scrim), .4) 100%),
+    linear-gradient(90deg, rgba(0, 0, 0, .62) 0%, rgba(0, 0, 0, .44) 45%, rgba(0, 0, 0, .1) 75%, rgba(0, 0, 0, 0) 100%),
+    linear-gradient(180deg, rgba(0, 0, 0, .04) 0%, rgba(0, 0, 0, .26) 100%),
     url("../img/sf-golden-gate.jpg") center 35% / cover no-repeat;
 }
-.hero h1, .hero-sub, .hero .lead, .hero .eyebrow, .hero .facts li { text-shadow: 0 1px 10px rgba(0, 0, 0, .55); }
-.hero h1 { color: #fff; }
-.hero h1 span { color: #F5C451; }
-.hero-sub { color: #fff; }
-.hero .lead { color: rgba(255, 255, 255, .93); }
-.hero .lead strong { color: #fff; }
-.hero .eyebrow, .hero .facts li {
-  background: rgba(255, 255, 255, .12); border-color: rgba(255, 255, 255, .32); color: #fff;
-  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+.page-head {
+  padding: 34px 0 30px;
+  background:
+    linear-gradient(90deg, rgba(0, 0, 0, .62) 0%, rgba(0, 0, 0, .44) 45%, rgba(0, 0, 0, .1) 75%, rgba(0, 0, 0, 0) 100%),
+    linear-gradient(180deg, rgba(0, 0, 0, .04) 0%, rgba(0, 0, 0, .26) 100%),
+    var(--photo) center 40% / cover no-repeat;
 }
-.hero .eyebrow .dot { background: #F5C451; box-shadow: 0 0 0 4px rgba(255, 255, 255, .18); }
-.hero .facts .ico { color: #F5C451; }
-.hero li a { color: #fff; text-decoration: underline; text-underline-offset: 2px; }
-.hero li a:hover { color: #F5C451; }
+.hero h1, .hero-sub, .hero .lead, .hero .eyebrow, .hero .facts li,
+.page-head .crumbs, .page-head h1, .page-desc { text-shadow: 0 1px 3px rgba(0, 0, 0, .75), 0 2px 18px rgba(0, 0, 0, .45); }
+.hero h1, .page-head h1 { color: #fff; }
+.hero h1 span { color: var(--hero-accent); }
+.hero h1 .tno { color: rgba(255, 255, 255, .82); }
+.page-head .ico-h1 { color: var(--hero-accent); }
+.hero-sub { color: #fff; }
+.hero .lead, .page-desc { color: rgba(255, 255, 255, .92); }
+.hero .lead strong { color: #fff; }
+.page-head .crumbs { color: rgba(255, 255, 255, .8); }
+.page-head .crumbs a { color: #fff; text-decoration: underline; text-underline-offset: 2px; }
+.page-head .crumbs a:hover { color: var(--hero-accent); }
+.hero .eyebrow { background: rgba(255, 255, 255, .12); border-color: rgba(255, 255, 255, .34); color: #fff;
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+.hero .facts li { background: transparent; border-color: transparent; color: #fff; padding-left: 0; padding-right: 6px; }
+.hero .eyebrow .dot { background: var(--hero-accent); box-shadow: 0 0 0 4px rgba(255, 255, 255, .18); }
+.hero .facts .ico { color: var(--hero-accent); }
+.hero .facts .fact-live { background: rgba(255, 255, 255, .12); border-color: rgba(255, 255, 255, .34); color: #fff;
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); border-color: var(--hero-accent); padding: 0; }
+.hero .facts .fact-live a, .hero li a { color: #fff; text-decoration: underline; text-underline-offset: 2px; }
+.hero .facts .fact-live a:hover { background: var(--hero-accent); color: #0B1420; text-shadow: none; }
+.hero .facts .fact-live a:hover .ico { color: #0B1420; }
+.hero .btn-ghost { background: rgba(255, 255, 255, .12); border-color: rgba(255, 255, 255, .34); color: #fff;
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); border: 1.5px solid rgba(255, 255, 255, .6); }
+.hero .btn-ghost:hover { background: rgba(255, 255, 255, .22); color: #fff; }
+.hero .dates-card { color: var(--ink); text-shadow: none; box-shadow: 0 18px 40px -16px rgba(0, 0, 0, .6); }
+.hero .nb-row { margin: 0 0 12px; }
+.hero .naacl-badge {
+  display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 10px;
+  padding: 5px 14px 5px 6px; border-radius: 999px; line-height: 1.25;
+  font-size: .9rem; font-weight: 600; text-decoration: none; text-shadow: none;
+  transition: transform .18s, box-shadow .18s;
+}
+.hero .naacl-badge:hover { transform: translateY(-2px); text-decoration: none; }
+.hero .naacl-badge .nb-lead { order: 0; padding-left: 8px; }
+.hero .naacl-badge .nb-name { font-weight: 800; letter-spacing: .02em; padding: 3px 12px; border-radius: 999px; font-size: 1rem; }
+.hero .naacl-badge .nb-url { font-family: var(--mono); font-size: .86rem; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 620px) { .hero .naacl-badge { border-radius: 16px; } }
+.hero .naacl-badge { background: #fff; color: #1B2230; border: 0; box-shadow: 0 10px 28px -10px rgba(0, 0, 0, .6); }
+.hero .naacl-badge .nb-name { background: #C8102E; color: #fff; }
+.hero .naacl-badge .nb-url { color: #1B2230; }
+.hero .naacl-badge:hover { color: #1B2230; box-shadow: 0 14px 32px -10px rgba(0, 0, 0, .7); }
+.page-head .nb-row { margin: 0 0 12px; }
+.page-head .naacl-badge {
+  display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 10px;
+  padding: 5px 14px 5px 6px; border-radius: 999px; line-height: 1.25;
+  font-size: .9rem; font-weight: 600; text-decoration: none; text-shadow: none;
+  transition: transform .18s, box-shadow .18s;
+}
+.page-head .naacl-badge:hover { transform: translateY(-2px); text-decoration: none; }
+.page-head .naacl-badge .nb-lead { order: 0; padding-left: 8px; }
+.page-head .naacl-badge .nb-name { font-weight: 800; letter-spacing: .02em; padding: 3px 12px; border-radius: 999px; font-size: 1rem; }
+.page-head .naacl-badge .nb-url { font-family: var(--mono); font-size: .86rem; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 620px) { .page-head .naacl-badge { border-radius: 16px; } }
+.page-head .naacl-badge { background: #fff; color: #1B2230; border: 0; box-shadow: 0 10px 28px -10px rgba(0, 0, 0, .6); }
+.page-head .naacl-badge .nb-name { background: #C8102E; color: #fff; }
+.page-head .naacl-badge .nb-url { color: #1B2230; }
+.page-head .naacl-badge:hover { color: #1B2230; box-shadow: 0 14px 32px -10px rgba(0, 0, 0, .7); }
+@media (max-width: 980px) {
+  .hero-photo { background: linear-gradient(rgba(0, 0, 0, .55), rgba(0, 0, 0, .55)), url("../img/sf-golden-gate.jpg") center 35% / cover no-repeat; }
+  .page-head { background: linear-gradient(rgba(0, 0, 0, .55), rgba(0, 0, 0, .55)), var(--photo) center 40% / cover no-repeat; }
+}
 .hero .btn-primary { background: #fff; color: #111; }
 .hero .btn-primary:hover { background: #F5C451; color: #111; }
-.hero .btn-ghost { background: rgba(255, 255, 255, .12); color: #fff; border-color: rgba(255, 255, 255, .6); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
-.hero .btn-ghost:hover { background: rgba(255, 255, 255, .22); }
-.hero .dates-card { color: var(--ink); text-shadow: none; box-shadow: 0 18px 40px -16px rgba(0, 0, 0, .6); }
-@media (max-width: 980px) {
-  .hero-photo {
-    background:
-      linear-gradient(180deg, rgba(var(--scrim), .78) 0%, rgba(var(--scrim), .7) 60%, rgba(var(--scrim), .82) 100%),
-      url("../img/sf-golden-gate.jpg") center 35% / cover no-repeat;
-  }
-}
+/* == HERO-THEME END == */

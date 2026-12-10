@@ -285,6 +285,7 @@ def nav(active):
 def page_header(slug, title, desc, photo, ico):
     return f"""<section class="page-head" style="--photo: url('/assets/img/{photo}')">
   <div class="wrap">
+    <p class="nb-row"><a class="naacl-badge" href="https://2027.naacl.org/" target="_blank" rel="noopener"><span class="nb-lead">Co-located with</span><span class="nb-name">NAACL 2027</span><span class="nb-url">2027.naacl.org&nbsp;&#8599;</span></a></p>
     <p class="crumbs"><a href="/">BanglaKnight</a> <span aria-hidden="true">/</span> {escape(title)}</p>
     <h1>{icon(ico, "ico ico-h1")}{escape(title)}</h1>
     <p class="page-desc">{escape(desc)}</p>
@@ -386,7 +387,7 @@ def render(i):
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@500;600;700;800&family=Hind+Siliguri:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/style.css?v=21">
+  <link rel="stylesheet" href="/assets/css/style.css?v=22">
 </head>
 <body class="page-{slug}">
 
