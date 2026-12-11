@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-11T18:36:00+00:00",
+ "updated": "2026-12-11T19:36:22+00:00",
  "dev": [
   {
    "team": "KKL",
    "affiliation": "GaTech",
-   "score": 0.9238
+   "score": 0.9242
   },
   {
    "team": "TensorBit",
@@ -302,6 +302,11 @@
    "score": 0.7567
   },
   {
+   "team": "Tribeni",
+   "affiliation": "Z. H. Sikder University of Science and Technology",
+   "score": 0.754
+  },
+  {
    "team": "roflmaok",
    "affiliation": "TBD",
    "score": 0.7536
@@ -340,11 +345,6 @@
    "team": "KnightFusion_BD",
    "affiliation": "IUBAT",
    "score": 0.7463
-  },
-  {
-   "team": "Tribeni",
-   "affiliation": "Z. H. Sikder University of Science and Technology",
-   "score": 0.7453
   },
   {
    "team": "mam13",
