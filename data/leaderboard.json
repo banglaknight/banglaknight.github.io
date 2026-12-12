@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:36:22+00:00",
+ "updated": "2026-12-12T09:19:51+00:00",
  "dev": [
   {
    "team": "KKL",
@@ -29,7 +29,7 @@
   {
    "team": "safe-tea",
    "affiliation": "Bindu Labs",
-   "score": 0.8891
+   "score": 0.8862
   },
   {
    "team": "BRACU_CL",
@@ -55,6 +55,11 @@
    "team": "FoySolo",
    "affiliation": "N/A",
    "score": 0.8479
+  },
+  {
+   "team": "BornoShield",
+   "affiliation": "North South University",
+   "score": 0.8427
   },
   {
    "team": "Wings of Freedom",
@@ -90,11 +95,6 @@
    "team": "Nguyen Thanh An",
    "affiliation": "VNUHCM - University of Information Technology (UIT)",
    "score": 0.8198
-  },
-  {
-   "team": "BornoShield",
-   "affiliation": "North South University",
-   "score": 0.8167
   },
   {
    "team": "Prometheus",
@@ -162,6 +162,11 @@
    "score": 0.7953
   },
   {
+   "team": "Code_X",
+   "affiliation": "University of Dhaka",
+   "score": 0.7947
+  },
+  {
    "team": "TenZen",
    "affiliation": "XUET",
    "score": 0.7937
@@ -207,11 +212,6 @@
    "score": 0.7817
   },
   {
-   "team": "Code_X",
-   "affiliation": "University of Dhaka",
-   "score": 0.7811
-  },
-  {
    "team": "KMinds",
    "affiliation": "KUET",
    "score": 0.7808
@@ -230,6 +230,11 @@
    "team": "Outliers",
    "affiliation": "Outliers",
    "score": 0.7785
+  },
+  {
+   "team": "Green Minds",
+   "affiliation": "Green University of Bangladesh",
+   "score": 0.7782
   },
   {
    "team": "Nirapod_LLM",
@@ -262,9 +267,9 @@
    "score": 0.7686
   },
   {
-   "team": "Green Minds",
-   "affiliation": "Green University of Bangladesh",
-   "score": 0.7666
+   "team": "PromptX",
+   "affiliation": "North South University",
+   "score": 0.7683
   },
   {
    "team": "Baymex",
@@ -297,6 +302,11 @@
    "score": 0.7596
   },
   {
+   "team": "Torwächter",
+   "affiliation": "JMU",
+   "score": 0.7585
+  },
+  {
    "team": "DiscoBoys",
    "affiliation": "MIT",
    "score": 0.7567
@@ -317,11 +327,6 @@
    "score": 0.7516
   },
   {
-   "team": "PromptX",
-   "affiliation": "North South University",
-   "score": 0.7515
-  },
-  {
    "team": "TokenHunter",
    "affiliation": "No Affiliation",
    "score": 0.751
@@ -335,11 +340,6 @@
    "team": "Bracu_odyssey",
    "affiliation": "BRAC University",
    "score": 0.7489
-  },
-  {
-   "team": "Torwächter",
-   "affiliation": "JMU",
-   "score": 0.7487
   },
   {
    "team": "KnightFusion_BD",
@@ -527,6 +527,11 @@
    "score": 0.7033
   },
   {
+   "team": "AI_HAS_COME",
+   "affiliation": "CUET",
+   "score": 0.6994
+  },
+  {
    "team": "BadBuzz",
    "affiliation": "BUBT",
    "score": 0.6982
@@ -582,19 +587,24 @@
    "score": 0.6788
   },
   {
+   "team": "BornoDecode",
+   "affiliation": "BRAC UNIVERSITY",
+   "score": 0.6751
+  },
+  {
    "team": "Team_404",
    "affiliation": "Chittagong University of Engineering and Technology",
    "score": 0.6712
   },
   {
-   "team": "AI HAS COME",
-   "affiliation": "CUET",
-   "score": 0.6699
-  },
-  {
    "team": "team67",
    "affiliation": "Brac University",
    "score": 0.6662
+  },
+  {
+   "team": "Imperio",
+   "affiliation": "BRAC University",
+   "score": 0.666
   },
   {
    "team": "Oryza",
@@ -680,6 +690,11 @@
    "team": "aspirants",
    "affiliation": "CUET",
    "score": 0.6228
+  },
+  {
+   "team": "High Hopes",
+   "affiliation": "Brac University",
+   "score": 0.6191
   },
   {
    "team": "Abu Bakkar",
