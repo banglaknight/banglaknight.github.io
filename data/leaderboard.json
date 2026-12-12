@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:19:51+00:00",
+ "updated": "2026-12-12T18:35:47+00:00",
  "dev": [
   {
    "team": "KKL",
@@ -272,6 +272,11 @@
    "score": 0.7683
   },
   {
+   "team": "Torwächter",
+   "affiliation": "JMU",
+   "score": 0.7668
+  },
+  {
    "team": "Baymex",
    "affiliation": "university of Scholars",
    "score": 0.766
@@ -302,11 +307,6 @@
    "score": 0.7596
   },
   {
-   "team": "Torwächter",
-   "affiliation": "JMU",
-   "score": 0.7585
-  },
-  {
    "team": "DiscoBoys",
    "affiliation": "MIT",
    "score": 0.7567
@@ -332,6 +332,11 @@
    "score": 0.751
   },
   {
+   "team": "SideQuest",
+   "affiliation": "CUET",
+   "score": 0.7505
+  },
+  {
    "team": "Team_Noob",
    "affiliation": "N/A",
    "score": 0.749
@@ -340,6 +345,11 @@
    "team": "Bracu_odyssey",
    "affiliation": "BRAC University",
    "score": 0.7489
+  },
+  {
+   "team": "Avengers",
+   "affiliation": "IUBAT",
+   "score": 0.7481
   },
   {
    "team": "KnightFusion_BD",
@@ -360,11 +370,6 @@
    "team": "NeuroKnight",
    "affiliation": "KUET",
    "score": 0.7406
-  },
-  {
-   "team": "SideQuest",
-   "affiliation": "CUET",
-   "score": 0.7395
   },
   {
    "team": "Buet_No_time_to_die",
@@ -432,6 +437,11 @@
    "score": 0.7333
   },
   {
+   "team": "BRACU_Maxwell_Den_computer_mechanics",
+   "affiliation": "BRAC University",
+   "score": 0.733
+  },
+  {
    "team": "RUET R-405",
    "affiliation": "RUET",
    "score": 0.7326
@@ -452,19 +462,9 @@
    "score": 0.7292
   },
   {
-   "team": "Avengers",
-   "affiliation": "IUBAT",
-   "score": 0.7275
-  },
-  {
    "team": "RMRL",
    "affiliation": "Islamic University of Technology",
    "score": 0.7273
-  },
-  {
-   "team": "BRACU_Maxwell_Den_computer_mechanics",
-   "affiliation": "BRAC University",
-   "score": 0.7269
   },
   {
    "team": "TryTillDeath",
@@ -687,6 +687,16 @@
    "score": 0.6342
   },
   {
+   "team": "uriel",
+   "affiliation": "BRAC University",
+   "score": 0.6342
+  },
+  {
+   "team": "gaach",
+   "affiliation": "brac University",
+   "score": 0.6246
+  },
+  {
    "team": "aspirants",
    "affiliation": "CUET",
    "score": 0.6228
@@ -697,9 +707,19 @@
    "score": 0.6191
   },
   {
+   "team": "Perplexity",
+   "affiliation": "Khulna University of Engineering & Technology (KUET), Bangladesh",
+   "score": 0.6139
+  },
+  {
    "team": "Abu Bakkar",
    "affiliation": "BOET",
    "score": 0.6069
+  },
+  {
+   "team": "Whites",
+   "affiliation": "Brac University",
+   "score": 0.6025
   },
   {
    "team": "Team_ss",
