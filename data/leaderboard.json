@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:35:58+00:00",
+ "updated": "2026-12-13T19:36:24+00:00",
  "dev": [
   {
    "team": "KKL",
@@ -24,7 +24,7 @@
   {
    "team": "CUET_AL_Masaar",
    "affiliation": "CUET",
-   "score": 0.893
+   "score": 0.8891
   },
   {
    "team": "safe-tea",
@@ -64,7 +64,7 @@
   {
    "team": "Batman",
    "affiliation": "Gotham City",
-   "score": 0.8416
+   "score": 0.8418
   },
   {
    "team": "Wings of Freedom",
@@ -169,7 +169,7 @@
   {
    "team": "chainsawmen",
    "affiliation": "BRAC University",
-   "score": 0.7929
+   "score": 0.7937
   },
   {
    "team": "Team_ss",
@@ -262,6 +262,11 @@
    "score": 0.7686
   },
   {
+   "team": "Court of the Crimson King",
+   "affiliation": "CUET",
+   "score": 0.7674
+  },
+  {
    "team": "Torwächter",
    "affiliation": "JMU",
    "score": 0.7668
@@ -270,11 +275,6 @@
    "team": "Baymex",
    "affiliation": "university of Scholars",
    "score": 0.766
-  },
-  {
-   "team": "Court of the Crimson King",
-   "affiliation": "CUET",
-   "score": 0.7659
   },
   {
    "team": "BEncoders",
@@ -507,14 +507,14 @@
    "score": 0.7171
   },
   {
+   "team": "KMinds",
+   "affiliation": "KUET",
+   "score": 0.7163
+  },
+  {
    "team": "BanglaNext",
    "affiliation": "Green University of Bangladesh",
    "score": 0.7152
-  },
-  {
-   "team": "KMinds",
-   "affiliation": "KUET",
-   "score": 0.7117
   },
   {
    "team": "Mbruv",
@@ -627,6 +627,11 @@
    "score": 0.675
   },
   {
+   "team": "Cuet_Dropout_Squad",
+   "affiliation": "cuet",
+   "score": 0.674
+  },
+  {
    "team": "Team_404",
    "affiliation": "Chittagong University of Engineering and Technology",
    "score": 0.6712
@@ -665,11 +670,6 @@
    "team": "Kaio_Ken",
    "affiliation": "UIU",
    "score": 0.6544
-  },
-  {
-   "team": "Cuet_Dropout_Squad",
-   "affiliation": "cuet",
-   "score": 0.6535
   },
   {
    "team": "AFRAHNiX",
