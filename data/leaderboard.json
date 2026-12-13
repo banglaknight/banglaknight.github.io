@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-12T19:36:30+00:00",
+ "updated": "2026-12-13T07:27:45+00:00",
  "dev": [
   {
    "team": "KKL",
    "affiliation": "GaTech",
    "score": 0.9242
+  },
+  {
+   "team": "PentaML",
+   "affiliation": "Penta Global Ltd",
+   "score": 0.9145
   },
   {
    "team": "TensorBit",
@@ -15,11 +20,6 @@
    "team": "zer0_shot",
    "affiliation": "BUET",
    "score": 0.9075
-  },
-  {
-   "team": "PentaML",
-   "affiliation": "Penta Global Ltd",
-   "score": 0.9072
   },
   {
    "team": "CUET_AL_Masaar",
@@ -42,6 +42,11 @@
    "score": 0.8764
   },
   {
+   "team": "BornoShield",
+   "affiliation": "North South University",
+   "score": 0.8623
+  },
+  {
    "team": "KingKong",
    "affiliation": "Green University of Bangladesh",
    "score": 0.8555
@@ -50,11 +55,6 @@
    "team": "Void",
    "affiliation": "KUET",
    "score": 0.8539
-  },
-  {
-   "team": "BornoShield",
-   "affiliation": "North South University",
-   "score": 0.8507
   },
   {
    "team": "FoySolo",
@@ -167,14 +167,19 @@
    "score": 0.7937
   },
   {
+   "team": "chainsawmen",
+   "affiliation": "BRAC University",
+   "score": 0.7929
+  },
+  {
+   "team": "Team_ss",
+   "affiliation": "KUET",
+   "score": 0.7921
+  },
+  {
    "team": "Maxwell's Den",
    "affiliation": "BRAC University",
    "score": 0.7919
-  },
-  {
-   "team": "chainsawmen",
-   "affiliation": "BRAC University",
-   "score": 0.7916
   },
   {
    "team": "9 ¾ Missing Values",
@@ -190,11 +195,6 @@
    "team": "AlphaBorno",
    "affiliation": "UoS, Bangladesh Finance PLC., UT Dallas",
    "score": 0.7856
-  },
-  {
-   "team": "KMinds",
-   "affiliation": "KUET",
-   "score": 0.7854
   },
   {
    "team": "Bornomala",
@@ -357,6 +357,11 @@
    "score": 0.7463
   },
   {
+   "team": "EnragedMf",
+   "affiliation": "Self",
+   "score": 0.7415
+  },
+  {
    "team": "mam13",
    "affiliation": "United International University",
    "score": 0.7412
@@ -447,11 +452,6 @@
    "score": 0.7326
   },
   {
-   "team": "EnragedMf",
-   "affiliation": "Self",
-   "score": 0.7326
-  },
-  {
    "team": "Team_UAlbany",
    "affiliation": "State University of New York at Albany",
    "score": 0.7321
@@ -497,6 +497,11 @@
    "score": 0.7152
   },
   {
+   "team": "KMinds",
+   "affiliation": "KUET",
+   "score": 0.7117
+  },
+  {
    "team": "ASK",
    "affiliation": "University of Dhaka",
    "score": 0.7059
@@ -527,6 +532,11 @@
    "score": 0.7033
   },
   {
+   "team": "Perplexity",
+   "affiliation": "KUET",
+   "score": 0.7033
+  },
+  {
    "team": "AI_HAS_COME",
    "affiliation": "CUET",
    "score": 0.6994
@@ -550,6 +560,11 @@
    "team": "ARIANUJ",
    "affiliation": "SHINHAN UNIVERSITY",
    "score": 0.6956
+  },
+  {
+   "team": "team",
+   "affiliation": "KUET",
+   "score": 0.6949
   },
   {
    "team": "Team_404",
@@ -597,11 +612,6 @@
    "score": 0.6712
   },
   {
-   "team": "BrokenPipe",
-   "affiliation": "NSU, RUET",
-   "score": 0.6692
-  },
-  {
    "team": "team67",
    "affiliation": "Brac University",
    "score": 0.6662
@@ -610,6 +620,11 @@
    "team": "Imperio",
    "affiliation": "BRAC University",
    "score": 0.666
+  },
+  {
+   "team": "BrokenPipe",
+   "affiliation": "NSU, RUET",
+   "score": 0.6645
   },
   {
    "team": "Oryza",
@@ -717,11 +732,6 @@
    "score": 0.6191
   },
   {
-   "team": "Perplexity",
-   "affiliation": "Khulna University of Engineering & Technology (KUET), Bangladesh",
-   "score": 0.6139
-  },
-  {
    "team": "Abu Bakkar",
    "affiliation": "BOET",
    "score": 0.6069
@@ -730,11 +740,6 @@
    "team": "Whites",
    "affiliation": "Brac University",
    "score": 0.6025
-  },
-  {
-   "team": "Team_ss",
-   "affiliation": "KUET",
-   "score": 0.4256
   },
   {
    "team": "Nothing",
