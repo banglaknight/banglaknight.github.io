@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:27:45+00:00",
+ "updated": "2026-12-13T18:35:58+00:00",
  "dev": [
   {
    "team": "KKL",
@@ -44,7 +44,12 @@
   {
    "team": "BornoShield",
    "affiliation": "North South University",
-   "score": 0.8623
+   "score": 0.8727
+  },
+  {
+   "team": "Void",
+   "affiliation": "KUET",
+   "score": 0.8595
   },
   {
    "team": "KingKong",
@@ -52,24 +57,19 @@
    "score": 0.8555
   },
   {
-   "team": "Void",
-   "affiliation": "KUET",
-   "score": 0.8539
-  },
-  {
    "team": "FoySolo",
    "affiliation": "N/A",
    "score": 0.8479
   },
   {
+   "team": "Batman",
+   "affiliation": "Gotham City",
+   "score": 0.8416
+  },
+  {
    "team": "Wings of Freedom",
    "affiliation": "University of Alberta, BUET",
    "score": 0.8402
-  },
-  {
-   "team": "Batman",
-   "affiliation": "Gotham City",
-   "score": 0.8359
   },
   {
    "team": "N00B",
@@ -242,11 +242,6 @@
    "score": 0.7773
   },
   {
-   "team": "PromptX",
-   "affiliation": "North South University",
-   "score": 0.7761
-  },
-  {
    "team": "UpsideDown",
    "affiliation": "United International University",
    "score": 0.7751
@@ -255,11 +250,6 @@
    "team": "Tagore",
    "affiliation": "MTU",
    "score": 0.7716
-  },
-  {
-   "team": "Nura Pagla",
-   "affiliation": "NUET",
-   "score": 0.7707
   },
   {
    "team": "Akash",
@@ -287,6 +277,11 @@
    "score": 0.7659
   },
   {
+   "team": "BEncoders",
+   "affiliation": "Center for Computational and Data Sciences Lab, IUB",
+   "score": 0.765
+  },
+  {
    "team": "BoombaDa",
    "affiliation": "Brac University",
    "score": 0.764
@@ -307,6 +302,11 @@
    "score": 0.7609
   },
   {
+   "team": "Nura Pagla",
+   "affiliation": "NUET",
+   "score": 0.7606
+  },
+  {
    "team": "510",
    "affiliation": "KUET",
    "score": 0.7596
@@ -315,6 +315,11 @@
    "team": "DiscoBoys",
    "affiliation": "MIT",
    "score": 0.7567
+  },
+  {
+   "team": "PromptX",
+   "affiliation": "North South University",
+   "score": 0.7548
   },
   {
    "team": "roflmaok",
@@ -335,6 +340,11 @@
    "team": "SideQuest",
    "affiliation": "CUET",
    "score": 0.7505
+  },
+  {
+   "team": "emni",
+   "affiliation": "emni",
+   "score": 0.7501
   },
   {
    "team": "Team_Noob",
@@ -359,17 +369,12 @@
   {
    "team": "EnragedMf",
    "affiliation": "Self",
-   "score": 0.7415
+   "score": 0.745
   },
   {
    "team": "mam13",
    "affiliation": "United International University",
    "score": 0.7412
-  },
-  {
-   "team": "BEncoders",
-   "affiliation": "Center for Computational and Data Sciences",
-   "score": 0.7409
   },
   {
    "team": "NeuroKnight",
@@ -397,8 +402,8 @@
    "score": 0.7368
   },
   {
-   "team": "emni",
-   "affiliation": "emni",
+   "team": "Perplexity",
+   "affiliation": "KUET",
    "score": 0.7368
   },
   {
@@ -457,6 +462,11 @@
    "score": 0.7321
   },
   {
+   "team": "Oryza",
+   "affiliation": "CUET",
+   "score": 0.7294
+  },
+  {
    "team": "OneManArmy",
    "affiliation": "OneManArmy",
    "score": 0.7292
@@ -470,6 +480,11 @@
    "team": "TryTillDeath",
    "affiliation": "N/A",
    "score": 0.7261
+  },
+  {
+   "team": "AI_HAS_COME",
+   "affiliation": "CUET",
+   "score": 0.7259
   },
   {
    "team": "Tu Nguyen",
@@ -502,6 +517,11 @@
    "score": 0.7117
   },
   {
+   "team": "Mbruv",
+   "affiliation": "Government Engineering College, Idukki",
+   "score": 0.7107
+  },
+  {
    "team": "ASK",
    "affiliation": "University of Dhaka",
    "score": 0.7059
@@ -532,14 +552,9 @@
    "score": 0.7033
   },
   {
-   "team": "Perplexity",
-   "affiliation": "KUET",
-   "score": 0.7033
-  },
-  {
-   "team": "AI_HAS_COME",
-   "affiliation": "CUET",
-   "score": 0.6994
+   "team": "BrokenPipe",
+   "affiliation": "NSU, RUET",
+   "score": 0.702
   },
   {
    "team": "BadBuzz",
@@ -607,6 +622,11 @@
    "score": 0.6751
   },
   {
+   "team": "Harmony",
+   "affiliation": "KUET",
+   "score": 0.675
+  },
+  {
    "team": "Team_404",
    "affiliation": "Chittagong University of Engineering and Technology",
    "score": 0.6712
@@ -620,16 +640,6 @@
    "team": "Imperio",
    "affiliation": "BRAC University",
    "score": 0.666
-  },
-  {
-   "team": "BrokenPipe",
-   "affiliation": "NSU, RUET",
-   "score": 0.6645
-  },
-  {
-   "team": "Oryza",
-   "affiliation": "CUET",
-   "score": 0.6615
   },
   {
    "team": "MrittuMachines",
@@ -655,6 +665,11 @@
    "team": "Kaio_Ken",
    "affiliation": "UIU",
    "score": 0.6544
+  },
+  {
+   "team": "Cuet_Dropout_Squad",
+   "affiliation": "cuet",
+   "score": 0.6535
   },
   {
    "team": "AFRAHNiX",
