@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T18:36:25+00:00",
+ "updated": "2026-12-14T19:37:01+00:00",
  "dev": [
   {
    "team": "KKL",
@@ -182,6 +182,11 @@
    "score": 0.7937
   },
   {
+   "team": "Team_ss",
+   "affiliation": "KUET",
+   "score": 0.7931
+  },
+  {
    "team": "Maxwell's Den",
    "affiliation": "BRAC University",
    "score": 0.7919
@@ -195,11 +200,6 @@
    "team": "InvariantNLP",
    "affiliation": "University of Asia Pacific",
    "score": 0.7884
-  },
-  {
-   "team": "Team_ss",
-   "affiliation": "KUET",
-   "score": 0.7882
   },
   {
    "team": "AlphaBorno",
@@ -572,6 +572,11 @@
    "score": 0.7033
   },
   {
+   "team": "Semicolon",
+   "affiliation": "IUBAT – International University of Business Agriculture and Technology",
+   "score": 0.7025
+  },
+  {
    "team": "BadBuzz",
    "affiliation": "BUBT",
    "score": 0.6982
@@ -650,11 +655,6 @@
    "team": "MrittuMachines",
    "affiliation": "IUT",
    "score": 0.6608
-  },
-  {
-   "team": "Semicolon",
-   "affiliation": "IUBAT – International University of Business Agriculture and Technology",
-   "score": 0.6607
   },
   {
    "team": "lonely_fighter",
