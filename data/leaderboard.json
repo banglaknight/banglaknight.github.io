@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-15T18:36:18+00:00",
+ "updated": "2026-12-16T08:26:49+00:00",
  "dev": [
   {
    "team": "KKL",
    "affiliation": "GaTech",
-   "score": 0.9242
+   "score": 0.9255
   },
   {
    "team": "PentaML",
@@ -107,7 +107,7 @@
    "score": 0.8198
   },
   {
-   "team": "KMinds",
+   "team": "9 ¾ Missing Values",
    "affiliation": "KUET",
    "score": 0.8182
   },
@@ -120,11 +120,6 @@
    "team": "RaRa_IUBAT",
    "affiliation": "International University of Business Agriculture and Technology (IUBAT)",
    "score": 0.8127
-  },
-  {
-   "team": "9 ¾ Missing Values",
-   "affiliation": "KUET",
-   "score": 0.8078
   },
   {
    "team": "ISHRAQ_Fan_Club",
@@ -212,6 +207,11 @@
    "score": 0.7884
   },
   {
+   "team": "Perplexity",
+   "affiliation": "KUET",
+   "score": 0.7866
+  },
+  {
    "team": "AlphaBorno",
    "affiliation": "UoS, Bangladesh Finance PLC., UT Dallas",
    "score": 0.7856
@@ -230,11 +230,6 @@
    "team": "Tribeni",
    "affiliation": "Z. H. Sikder University of Science and Technology",
    "score": 0.7833
-  },
-  {
-   "team": "Perplexity",
-   "affiliation": "KUET",
-   "score": 0.782
   },
   {
    "team": "Cyborg",
@@ -269,7 +264,7 @@
   {
    "team": "Green Minds",
    "affiliation": "Green University of Bangladesh",
-   "score": 0.7756
+   "score": 0.7751
   },
   {
    "team": "UpsideDown",
@@ -327,14 +322,14 @@
    "score": 0.7627
   },
   {
+   "team": "510",
+   "affiliation": "KUET",
+   "score": 0.7619
+  },
+  {
    "team": "zero",
    "affiliation": "BUET",
    "score": 0.7609
-  },
-  {
-   "team": "510",
-   "affiliation": "KUET",
-   "score": 0.7608
   },
   {
    "team": "Nura Pagla",
@@ -355,6 +350,11 @@
    "team": "DiscoBoys",
    "affiliation": "MIT",
    "score": 0.7567
+  },
+  {
+   "team": "KMinds",
+   "affiliation": "KUET",
+   "score": 0.756
   },
   {
    "team": "Court of the Crimson King",
@@ -537,6 +537,11 @@
    "score": 0.7171
   },
   {
+   "team": "Kaio_Ken",
+   "affiliation": "UIU",
+   "score": 0.7168
+  },
+  {
    "team": "BanglaNext",
    "affiliation": "Green University of Bangladesh",
    "score": 0.7152
@@ -640,11 +645,6 @@
    "team": "Harmony",
    "affiliation": "KUET",
    "score": 0.675
-  },
-  {
-   "team": "Kaio_Ken",
-   "affiliation": "UIU",
-   "score": 0.673
   },
   {
    "team": "Team_404",
