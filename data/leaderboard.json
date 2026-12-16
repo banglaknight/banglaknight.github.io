@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:26:49+00:00",
+ "updated": "2026-12-16T19:36:57+00:00",
  "dev": [
   {
    "team": "KKL",
@@ -57,19 +57,19 @@
    "score": 0.8595
   },
   {
+   "team": "BrokenPipe",
+   "affiliation": "NSU, RUET",
+   "score": 0.859
+  },
+  {
    "team": "FoySolo",
    "affiliation": "N/A",
    "score": 0.8479
   },
   {
-   "team": "BrokenPipe",
-   "affiliation": "NSU, RUET",
-   "score": 0.8442
-  },
-  {
    "team": "Batman",
-   "affiliation": "Gotham City",
-   "score": 0.8418
+   "affiliation": "CCDS",
+   "score": 0.8412
   },
   {
    "team": "Wings of Freedom",
@@ -110,6 +110,11 @@
    "team": "9 ¾ Missing Values",
    "affiliation": "KUET",
    "score": 0.8182
+  },
+  {
+   "team": "KMinds",
+   "affiliation": "KUET",
+   "score": 0.8132
   },
   {
    "team": "Prometheus",
@@ -209,7 +214,7 @@
   {
    "team": "Perplexity",
    "affiliation": "KUET",
-   "score": 0.7866
+   "score": 0.7878
   },
   {
    "team": "AlphaBorno",
@@ -237,6 +242,11 @@
    "score": 0.7817
   },
   {
+   "team": "Lekhonics",
+   "affiliation": "BUET",
+   "score": 0.779
+  },
+  {
    "team": "MoonKnight",
    "affiliation": "Islamic University of Technology",
    "score": 0.7785
@@ -255,11 +265,6 @@
    "team": "Nirapod_LLM",
    "affiliation": "BRAC University",
    "score": 0.7773
-  },
-  {
-   "team": "Lekhonics",
-   "affiliation": "BUET",
-   "score": 0.7769
   },
   {
    "team": "Green Minds",
@@ -352,11 +357,6 @@
    "score": 0.7567
   },
   {
-   "team": "KMinds",
-   "affiliation": "KUET",
-   "score": 0.756
-  },
-  {
    "team": "Court of the Crimson King",
    "affiliation": "CUET",
    "score": 0.7559
@@ -407,11 +407,6 @@
    "score": 0.7463
   },
   {
-   "team": "Cuet_Dropout_Squad",
-   "affiliation": "cuet",
-   "score": 0.7453
-  },
-  {
    "team": "Mbruv",
    "affiliation": "Government Engineering College, Idukki",
    "score": 0.7453
@@ -420,6 +415,16 @@
    "team": "EnragedMf",
    "affiliation": "Self",
    "score": 0.745
+  },
+  {
+   "team": "Cuet_Dropout_Squad",
+   "affiliation": "cuet",
+   "score": 0.7442
+  },
+  {
+   "team": "monster",
+   "affiliation": "KUET",
+   "score": 0.742
   },
   {
    "team": "mam13",
@@ -615,6 +620,11 @@
    "team": "Solo",
    "affiliation": "MU",
    "score": 0.6917
+  },
+  {
+   "team": "Juktakkhor",
+   "affiliation": "Green University of Bangladesh",
+   "score": 0.6893
   },
   {
    "team": "RNG",
