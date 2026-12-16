@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:36:57+00:00",
+ "updated": "2026-12-16T23:55:49+00:00",
  "dev": [
   {
    "team": "KKL",
@@ -34,7 +34,7 @@
   {
    "team": "CUET_AL_Masaar",
    "affiliation": "CUET",
-   "score": 0.8803
+   "score": 0.8807
   },
   {
    "team": "BRACU_CL",
@@ -110,11 +110,6 @@
    "team": "9 ¾ Missing Values",
    "affiliation": "KUET",
    "score": 0.8182
-  },
-  {
-   "team": "KMinds",
-   "affiliation": "KUET",
-   "score": 0.8132
   },
   {
    "team": "Prometheus",
@@ -500,6 +495,11 @@
    "team": "Team_UAlbany",
    "affiliation": "State University of New York at Albany",
    "score": 0.7321
+  },
+  {
+   "team": "KMinds",
+   "affiliation": "KUET",
+   "score": 0.7308
   },
   {
    "team": "OneManArmy",
