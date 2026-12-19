@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:48:33+00:00",
+ "updated": "2026-12-19T04:41:11+00:00",
  "dev": [
   {
    "team": "KKL",
@@ -22,14 +22,14 @@
    "score": 0.9075
   },
   {
+   "team": "BornoShield",
+   "affiliation": "North South University",
+   "score": 0.905
+  },
+  {
    "team": "BrokenPipe",
    "affiliation": "NSU, RUET",
    "score": 0.9041
-  },
-  {
-   "team": "BornoShield",
-   "affiliation": "North South University",
-   "score": 0.9028
   },
   {
    "team": "safe-tea",
@@ -437,14 +437,14 @@
    "score": 0.742
   },
   {
-   "team": "NeuroKnight",
-   "affiliation": "KUET",
-   "score": 0.7418
-  },
-  {
    "team": "mam13",
    "affiliation": "United International University",
    "score": 0.7412
+  },
+  {
+   "team": "NeuroKnight",
+   "affiliation": "KUET",
+   "score": 0.7394
   },
   {
    "team": "Marsam",
@@ -515,6 +515,11 @@
    "team": "TryTillDeath",
    "affiliation": "N/A",
    "score": 0.7261
+  },
+  {
+   "team": "Love26",
+   "affiliation": "RUET",
+   "score": 0.7249
   },
   {
    "team": "Tu Nguyen",
@@ -615,11 +620,6 @@
    "team": "Team_404",
    "affiliation": "cuet",
    "score": 0.6936
-  },
-  {
-   "team": "Love26",
-   "affiliation": "RUET",
-   "score": 0.6928
   },
   {
    "team": "Solo",
