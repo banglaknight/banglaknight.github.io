@@ -22,7 +22,7 @@
         <p class="kit-links">{{i:play}}<a href="https://colab.research.google.com/github/banglaknight/banglaknight.github.io/blob/main/data/files/BanglaKnight_starter.ipynb">Open in Colab</a> (GPU runtime)<br>{{i:download}}<a href="/data/files/BanglaKnight_starter.ipynb" download>Download .ipynb</a><br>{{i:download}}<a href="/data/files/sample_submission.zip" download>Sample submission</a> (format example, every label 0)</p>
       </div>
     </div>
-    <p class="note-small">Each prompt has three rows, one per written form, that share a <code>prompt_id</code> and a <code>label</code>. Columns: <code>id</code>, <code>prompt_id</code>, <code>form</code>, <code>text</code>, <code>label</code> (the blind sets have no <code>label</code>). A submission is a zip with one file, <code>predictions.csv</code>, with the columns <code>id,label</code> and one row for every row of the blind file.</p>
+    <p class="note-small">In train, dev and dev-test, each prompt has three rows, one per written form, that share a <code>prompt_id</code> (and, in train and dev, a <code>label</code>). Columns: <code>id</code>, <code>prompt_id</code>, <code>form</code>, <code>text</code>, <code>label</code> (dev-test has no <code>label</code>). The test file has only two columns, <code>id</code> and <code>text</code>: its ids are random and its rows are in random order. A submission is a zip with one file, <code>predictions.csv</code>, with the columns <code>id,label</code> and one row for every row of the blind file.</p>
   </div>
 </section>
 
