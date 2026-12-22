@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:35:51+00:00",
+ "updated": "2026-12-22T00:20:16+00:00",
  "dev": [
   {
    "team": "BrokenPipe",
@@ -72,14 +72,14 @@
    "score": 0.8402
   },
   {
+   "team": "Learners",
+   "affiliation": "KUET",
+   "score": 0.8388
+  },
+  {
    "team": "N00B",
    "affiliation": "RUET",
    "score": 0.8359
-  },
-  {
-   "team": "Learners",
-   "affiliation": "KUET",
-   "score": 0.835
   },
   {
    "team": "X",
