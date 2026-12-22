@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:35:58+00:00",
+ "updated": "2026-12-22T22:36:40+00:00",
  "dev": [
   {
    "team": "KKL",
@@ -119,7 +119,7 @@
   {
    "team": "Lekhonics",
    "affiliation": "BUET",
-   "score": 0.8133
+   "score": 0.8162
   },
   {
    "team": "Prometheus",
@@ -137,14 +137,14 @@
    "score": 0.8092
   },
   {
+   "team": "team",
+   "affiliation": "KUET",
+   "score": 0.809
+  },
+  {
    "team": "ISHRAQ_Fan_Club",
    "affiliation": "Islamic University of Technology",
    "score": 0.8063
-  },
-  {
-   "team": "team",
-   "affiliation": "KUET",
-   "score": 0.8061
   },
   {
    "team": "Team Unknown",
@@ -190,6 +190,11 @@
    "team": "Mbruv",
    "affiliation": "Government Engineering College, Idukki",
    "score": 0.7988
+  },
+  {
+   "team": "Aww",
+   "affiliation": "BUET",
+   "score": 0.7974
   },
   {
    "team": "ChikunGunya",
@@ -265,11 +270,6 @@
    "team": "Nura Pagla",
    "affiliation": "NUET",
    "score": 0.784
-  },
-  {
-   "team": "Aww",
-   "affiliation": "BUET",
-   "score": 0.7835
   },
   {
    "team": "Cyborg",
