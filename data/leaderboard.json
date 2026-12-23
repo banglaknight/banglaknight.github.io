@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:36:10+00:00",
+ "updated": "2026-12-23T22:36:32+00:00",
  "dev": [
   {
    "team": "KKL",
@@ -412,6 +412,11 @@
    "score": 0.7555
   },
   {
+   "team": "DUS_Knights",
+   "affiliation": "Heinrich Heine University Düsseldorf",
+   "score": 0.7545
+  },
+  {
    "team": "roflmaok",
    "affiliation": "TBD",
    "score": 0.7536
@@ -572,6 +577,11 @@
    "score": 0.7246
   },
   {
+   "team": "Junaid",
+   "affiliation": "UAP",
+   "score": 0.7239
+  },
+  {
    "team": "ArcReactor",
    "affiliation": "Independent researcher",
    "score": 0.7234
@@ -600,11 +610,6 @@
    "team": "Kaio_Ken",
    "affiliation": "UIU",
    "score": 0.7168
-  },
-  {
-   "team": "Junaid",
-   "affiliation": "UAP",
-   "score": 0.7166
   },
   {
    "team": "Oryza",
@@ -677,14 +682,14 @@
    "score": 0.6917
   },
   {
+   "team": "Chorispora",
+   "affiliation": "Independent",
+   "score": 0.6913
+  },
+  {
    "team": "RNG",
    "affiliation": "CUET",
    "score": 0.689
-  },
-  {
-   "team": "DUS_Knights",
-   "affiliation": "Heinrich Heine University Düsseldorf",
-   "score": 0.6888
   },
   {
    "team": "IReL_IIT(BHU)",
