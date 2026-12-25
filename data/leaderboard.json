@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:36:35+00:00",
+ "updated": "2026-12-25T22:37:12+00:00",
  "dev": [
   {
    "team": "BrokenPipe",
@@ -652,6 +652,11 @@
    "score": 0.7132
   },
   {
+   "team": "Ungabunga",
+   "affiliation": "CUET",
+   "score": 0.7128
+  },
+  {
    "team": "ASK",
    "affiliation": "University of Dhaka",
    "score": 0.7059
@@ -820,11 +825,6 @@
    "team": "uriel",
    "affiliation": "BRAC University",
    "score": 0.6342
-  },
-  {
-   "team": "Ungabunga",
-   "affiliation": "CUET",
-   "score": 0.6279
   },
   {
    "team": "datacrafts",
