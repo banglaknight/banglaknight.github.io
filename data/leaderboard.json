@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:36:49+00:00",
+ "updated": "2026-12-26T21:37:54+00:00",
  "dev": [
   {
    "team": "BrokenPipe",
@@ -527,6 +527,11 @@
    "score": 0.7382
   },
   {
+   "team": "Ungabunga",
+   "affiliation": "CUET",
+   "score": 0.7374
+  },
+  {
    "team": "Marsam",
    "affiliation": "IUS",
    "score": 0.7371
@@ -660,11 +665,6 @@
    "team": "Oryza",
    "affiliation": "CUET",
    "score": 0.7132
-  },
-  {
-   "team": "Ungabunga",
-   "affiliation": "CUET",
-   "score": 0.7128
   },
   {
    "team": "ASK",
