@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:36:56+00:00",
+ "updated": "2026-12-29T22:37:10+00:00",
  "dev": [
   {
    "team": "CUET_AL_Masaar",
@@ -130,11 +130,6 @@
    "team": "Tribeni",
    "affiliation": "Z. H. Sikder University of Science and Technology",
    "score": 0.8291
-  },
-  {
-   "team": "Lekhonics",
-   "affiliation": "BUET",
-   "score": 0.8282
   },
   {
    "team": "Aww",
@@ -365,6 +360,11 @@
    "team": "Nirapod_LLM",
    "affiliation": "BRAC University",
    "score": 0.7773
+  },
+  {
+   "team": "Lekhonics",
+   "affiliation": "BUET",
+   "score": 0.7734
   },
   {
    "team": "510",
