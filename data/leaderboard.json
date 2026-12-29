@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:37:07+00:00",
+ "updated": "2026-12-29T01:42:33+00:00",
  "dev": [
   {
    "team": "CUET_AL_Masaar",
@@ -282,6 +282,11 @@
    "score": 0.7884
   },
   {
+   "team": "Fearless_Prohori",
+   "affiliation": "SEMO",
+   "score": 0.7883
+  },
+  {
    "team": "Mbruv",
    "affiliation": "Government Engineering College, Idukki",
    "score": 0.7869
@@ -485,11 +490,6 @@
    "team": "roflmaok",
    "affiliation": "TBD",
    "score": 0.7536
-  },
-  {
-   "team": "Fearless_Prohori",
-   "affiliation": "SEMO",
-   "score": 0.7532
   },
   {
    "team": "NULL",
