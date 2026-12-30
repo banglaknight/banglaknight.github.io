@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-29T23:22:39+00:00",
+ "updated": "2026-12-30T21:36:15+00:00",
  "dev": [
   {
    "team": "CUET_AL_Masaar",
-   "affiliation": "CUET",
-   "score": 0.9297
+   "affiliation": "Chittagong University of Engineering and Technology (CUET)",
+   "score": 0.9407
   },
   {
    "team": "Batman",
    "affiliation": "Independent University, Bangladesh",
-   "score": 0.9287
+   "score": 0.9353
   },
   {
    "team": "BrokenPipe",
@@ -20,6 +20,11 @@
    "team": "KKL",
    "affiliation": "GaTech",
    "score": 0.9259
+  },
+  {
+   "team": "Rakshak",
+   "affiliation": "Osmania University, Thomson Reuters",
+   "score": 0.9183
   },
   {
    "team": "TensorBit",
@@ -39,7 +44,7 @@
   {
    "team": "KMinds",
    "affiliation": "KUET",
-   "score": 0.908
+   "score": 0.9082
   },
   {
    "team": "zer0_shot",
@@ -49,7 +54,7 @@
   {
    "team": "PentaML",
    "affiliation": "Penta Global Ltd",
-   "score": 0.8995
+   "score": 0.9049
   },
   {
    "team": "AK",
@@ -62,9 +67,9 @@
    "score": 0.8764
   },
   {
-   "team": "Rakshak",
-   "affiliation": "Osmania University, Thomson Reuters",
-   "score": 0.8647
+   "team": "Perplexity",
+   "affiliation": "KUET",
+   "score": 0.8666
   },
   {
    "team": "Void",
@@ -87,19 +92,14 @@
    "score": 0.8527
   },
   {
-   "team": "Perplexity",
+   "team": "Learners",
    "affiliation": "KUET",
-   "score": 0.848
+   "score": 0.8507
   },
   {
    "team": "FoySolo",
    "affiliation": "N/A",
    "score": 0.8479
-  },
-  {
-   "team": "Learners",
-   "affiliation": "KUET",
-   "score": 0.8478
   },
   {
    "team": "Harmony",
@@ -147,6 +147,11 @@
    "score": 0.8229
   },
   {
+   "team": "team",
+   "affiliation": "KUET",
+   "score": 0.8223
+  },
+  {
    "team": "Nguyen Thanh An",
    "affiliation": "VNUHCM - University of Information Technology (UIT)",
    "score": 0.8203
@@ -167,11 +172,6 @@
    "score": 0.8158
   },
   {
-   "team": "team",
-   "affiliation": "KUET",
-   "score": 0.8153
-  },
-  {
    "team": "Prometheus",
    "affiliation": "Rajshahi University Of Engineering & Technology",
    "score": 0.8131
@@ -190,6 +190,11 @@
    "team": "ISHRAQ_Fan_Club",
    "affiliation": "Islamic University of Technology",
    "score": 0.8063
+  },
+  {
+   "team": "BanglaDay",
+   "affiliation": "Islamic University of Technology",
+   "score": 0.8053
   },
   {
    "team": "Team Unknown",
@@ -227,9 +232,24 @@
    "score": 0.7998
   },
   {
+   "team": "DUS_Knights",
+   "affiliation": "Heinrich Heine University Düsseldorf",
+   "score": 0.7975
+  },
+  {
+   "team": "nabidnur",
+   "affiliation": "",
+   "score": 0.7967
+  },
+  {
    "team": "ChikunGunya",
    "affiliation": "North South University",
    "score": 0.7967
+  },
+  {
+   "team": "BanglaNext",
+   "affiliation": "Green University of Bangladesh",
+   "score": 0.7965
   },
   {
    "team": "Target_Q1",
@@ -240,11 +260,6 @@
    "team": "Patronus",
    "affiliation": "Independent",
    "score": 0.7958
-  },
-  {
-   "team": "nabidnur",
-   "affiliation": "",
-   "score": 0.7956
   },
   {
    "team": "SAS",
@@ -262,14 +277,14 @@
    "score": 0.7937
   },
   {
-   "team": "BanglaNext",
-   "affiliation": "Green University of Bangladesh",
-   "score": 0.7931
-  },
-  {
    "team": "Team_ss",
    "affiliation": "KUET",
    "score": 0.7931
+  },
+  {
+   "team": "NeuroKnight",
+   "affiliation": "KUET",
+   "score": 0.7925
   },
   {
    "team": "Maxwell's Den",
@@ -277,14 +292,9 @@
    "score": 0.7919
   },
   {
-   "team": "BanglaDay",
-   "affiliation": "Islamic University of Technology",
-   "score": 0.7912
-  },
-  {
-   "team": "DUS_Knights",
-   "affiliation": "Heinrich Heine University Düsseldorf",
-   "score": 0.7906
+   "team": "Triple M",
+   "affiliation": "KUET",
+   "score": 0.7899
   },
   {
    "team": "InvariantNLP",
@@ -292,19 +302,9 @@
    "score": 0.7884
   },
   {
-   "team": "Fearless_Prohori",
-   "affiliation": "SEMO",
-   "score": 0.7883
-  },
-  {
    "team": "Mbruv",
    "affiliation": "Government Engineering College, Idukki",
    "score": 0.7869
-  },
-  {
-   "team": "NeuroKnight",
-   "affiliation": "KUET",
-   "score": 0.7863
   },
   {
    "team": "AlphaBorno",
@@ -320,6 +320,11 @@
    "team": "Dexter",
    "affiliation": "University of Scholars",
    "score": 0.7846
+  },
+  {
+   "team": "emni",
+   "affiliation": "KUET",
+   "score": 0.7838
   },
   {
    "team": "Cyborg",
@@ -362,6 +367,11 @@
    "score": 0.7773
   },
   {
+   "team": "K1",
+   "affiliation": "KUET",
+   "score": 0.7752
+  },
+  {
    "team": "Lekhonics",
    "affiliation": "BUET",
    "score": 0.7734
@@ -370,11 +380,6 @@
    "team": "510",
    "affiliation": "KUET",
    "score": 0.7722
-  },
-  {
-   "team": "emni",
-   "affiliation": "emni",
-   "score": 0.7721
   },
   {
    "team": "Tagore",
@@ -412,11 +417,6 @@
    "score": 0.7686
   },
   {
-   "team": "Triple M",
-   "affiliation": "KUET",
-   "score": 0.7668
-  },
-  {
    "team": "Torwächter",
    "affiliation": "JMU",
    "score": 0.7668
@@ -430,6 +430,11 @@
    "team": "BoombaDa",
    "affiliation": "Brac University",
    "score": 0.764
+  },
+  {
+   "team": "Cuet_Dropout_Squad",
+   "affiliation": "cuet",
+   "score": 0.7628
   },
   {
    "team": "CSECU_Prohori",
@@ -472,11 +477,6 @@
    "score": 0.7567
   },
   {
-   "team": "Court of the Crimson King",
-   "affiliation": "CUET",
-   "score": 0.7559
-  },
-  {
    "team": "Avengers",
    "affiliation": "IUBAT",
    "score": 0.7555
@@ -492,9 +492,19 @@
    "score": 0.7546
   },
   {
+   "team": "Fearless_Prohori",
+   "affiliation": "SEMO",
+   "score": 0.7542
+  },
+  {
    "team": "roflmaok",
    "affiliation": "TBD",
    "score": 0.7536
+  },
+  {
+   "team": "BlackForest",
+   "affiliation": "Comilla University",
+   "score": 0.7516
   },
   {
    "team": "NULL",
@@ -622,9 +632,19 @@
    "score": 0.7321
   },
   {
+   "team": "Court of the Crimson King",
+   "affiliation": "CUET",
+   "score": 0.7315
+  },
+  {
    "team": "BEncoders",
    "affiliation": "Center for Computational and Data Sciences Lab, IUB",
-   "score": 0.7312
+   "score": 0.7315
+  },
+  {
+   "team": "ayush13",
+   "affiliation": "Student, India",
+   "score": 0.7308
   },
   {
    "team": "Juktakkhor",
@@ -675,11 +695,6 @@
    "team": "ArcReactor",
    "affiliation": "Independent researcher",
    "score": 0.7234
-  },
-  {
-   "team": "BlackForest",
-   "affiliation": "Comilla University",
-   "score": 0.7219
   },
   {
    "team": "Deepon Halder",
@@ -802,11 +817,6 @@
    "score": 0.6717
   },
   {
-   "team": "K1",
-   "affiliation": "KUET",
-   "score": 0.6711
-  },
-  {
    "team": "aspirants",
    "affiliation": "CUET",
    "score": 0.6707
@@ -915,11 +925,6 @@
    "team": "gaach",
    "affiliation": "brac University",
    "score": 0.6246
-  },
-  {
-   "team": "Cuet_Dropout_Squad",
-   "affiliation": "cuet",
-   "score": 0.6222
   },
   {
    "team": "polok_1971",
