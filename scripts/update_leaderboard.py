@@ -3,7 +3,7 @@
 Reads the public leaderboard API of the Development and Test phases, keeps each team's entry
 (team name and affiliation from the submission form, Defense Score), sorts by score and writes
 data/leaderboard.json with the time of the update. build.py turns that file into the two boards.
-Test scores stay hidden on CodaBench until Feb 3, 2027, so the test board stays empty until then.
+Test scores are public on CodaBench (since Jan 1, 2027), so the test board fills in as teams submit.
 Since Nov 2026 CodaBench's bot check (Anubis) answers scripts with an HTML page, and since Nov 24 with a
 302 that sets a cookie and has no Location header. When either happens the
 script leaves the file unchanged, prints a warning and exits without an error, so the Action stays green.
@@ -71,7 +71,7 @@ def entries(submissions, key):
         if s.get("owner") in ORGANIZERS or s.get("owner") in HIDDEN:
             continue
         score = next((float(x["score"]) for x in s.get("scores", []) if x.get("column_key") == key), None)
-        if score is None:                           # hidden (test phase before Feb 3) or not scored
+        if score is None:                           # not scored (or a hidden column)
             continue
         fs = s.get("fact_sheet_answers") or {}
         out.append({"team": (fs.get("team_name") or s.get("owner") or "").strip()[:80],
